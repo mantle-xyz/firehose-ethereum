@@ -11,7 +11,7 @@ require (
 	github.com/josephburnett/jd v1.7.1
 	github.com/klauspost/compress v1.17.11
 	github.com/mitchellh/go-testing-interface v1.14.1
-	github.com/mostynb/go-grpc-compression v1.1.17
+	github.com/mostynb/go-grpc-compression v1.2.3
 	github.com/spf13/cobra v1.7.0
 	github.com/spf13/pflag v1.0.5
 	github.com/spf13/viper v1.15.0
